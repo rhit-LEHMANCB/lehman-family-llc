@@ -1,4 +1,4 @@
-import { IconMail, IconPhone } from "@tabler/icons-react";
+import { IconArrowDown, IconMail, IconPhone } from "@tabler/icons-react";
 import { FloatingNav } from "@/components/ui/floating-navbar";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
@@ -15,7 +15,7 @@ export default function Home() {
       <FloatingNav navItems={navItems} />
 
       {/* Hero */}
-      <section id="home" className="relative h-screen min-h-[600px] w-full overflow-hidden">
+      <section id="home" className="relative h-screen min-h-[600px] w-full overflow-clip">
         <div
           className="absolute inset-0 scale-105 bg-cover bg-center"
           style={{ backgroundImage: "url('/house.webp')" }}
@@ -36,9 +36,9 @@ export default function Home() {
         <a
           href="#work"
           aria-label="Scroll to content"
-          className="absolute bottom-8 left-1/2 z-10 h-12 w-7 -translate-x-1/2 rounded-full border border-white/40"
+          className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2 p-2 text-white/70 transition-colors hover:text-white"
         >
-          <span className="mx-auto mt-2 block h-2 w-1 animate-bounce rounded-full bg-white/70" />
+          <IconArrowDown className="h-6 w-6 animate-bounce" stroke={1.5} />
         </a>
       </section>
 
